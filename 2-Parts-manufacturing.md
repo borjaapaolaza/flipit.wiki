@@ -4,3 +4,5 @@ There are two types of files:
 * 3D Print (.stl)
 * LaserCut (.dxf)
 
+This files can be downloaded from this repository.
+
