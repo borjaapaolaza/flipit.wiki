@@ -1,4 +1,3 @@
-# Introduction
 This prototype was created withing a week, so it accepts (and welcomes) improvements. The team will try to make them but contributions would be great. Here is a list of suggestions.
 
 # Suggestions
