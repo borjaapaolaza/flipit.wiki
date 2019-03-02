@@ -16,6 +16,7 @@ To build your own flipit prototype, you will need.
 * 2x Actuonix P16-50-64-12P + LAC: [buy here (US)](https://www.actuonix.com/P16-P-Linear-Actuator-p/p16-p.htm?1=1&CartID=0)
 * 1x Solid wire set: [buy here (US)](https://www.amazon.com/Adafruit-Accessories-Hook-up-Spool-22AWG/dp/B00XW2O95A/ref=sr_1_7?keywords=SOLID+WIRE&qid=1551555035&s=gateway&sr=8-7) 
 * 3D printer filament (PLA, 0.75mm): [buy here (US)](https://www.amazon.com/AmazonBasics-Printer-Filament-2-85mm-Black/dp/B07H9M7X5H/ref=sr_1_2_sspa?keywords=pla+black&qid=1551121742&s=gateway&sr=8-2-spons&psc=1)
+* Soldering tin: [buy here (US)](https://www.amazon.com/HGMZZQ-Solder-Electrical-Soldering-1-0mm-0-22lbs/dp/B07BGY99SN/ref=sr_1_1_sspa?keywords=soldering+tin&qid=1551555135&s=gateway&sr=8-1-spons&psc=1)
 * Screws and nuts
 
 Required equipment and tools include:
