@@ -4,5 +4,5 @@ There are two types of files:
 * 3D Print (.stl)
 * LaserCut (.dxf)
 
-This files can be downloaded from this repository.
+This files can be found in the `3dPrint` and `LaserCut` folders. Note that the lasercut pieces can be printed with 1/8 inch depth.  
 
